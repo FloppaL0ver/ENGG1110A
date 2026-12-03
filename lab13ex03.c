@@ -31,9 +31,10 @@ int isPalindrome(char word[]) {
     return 1;
 
   if (word[0] == word[len-1]) {
+    if (len == 2)
+      return 1;
     //remove first and last letter and return isPalindrome[newString]
-    char newWord[len-2], *ptr = NULL;
-    ptr = word;
+    char newWord[len-2], *ptr = word;
     ptr++;
     for (int i = 0; i < len-2; i++) {
       newWord[i] = *ptr;
